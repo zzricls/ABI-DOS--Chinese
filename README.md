@@ -107,15 +107,18 @@ ABI-DOS 是 GameMaker 做的，但**全部文本都外置**在游戏目录的 `l
 
 ## 授权
 
-| 内容 | 授权 |
-|---|---|
-| `install.ps1` | MIT（见 [LICENSE](LICENSE)） |
-| `zh-subset.ttf` | SIL Open Font License 1.1（见 [LICENSE-OFL.txt](LICENSE-OFL.txt)，基于 Noto Sans SC） |
-| `language.ini` 中的中文译文 | CC BY-NC-SA 4.0 |
-| ABI-DOS 游戏本体及英文原文 | © Fernando SM |
+| 内容 | 授权 | 许可证文件 |
+|---|---|---|
+| `install.ps1`（脚本代码） | MIT | [LICENSE](LICENSE) |
+| `zh-subset.ttf`（字体） | SIL Open Font License 1.1，基于 Noto Sans SC | [LICENSE-OFL.txt](LICENSE-OFL.txt) |
+| 中文译文（`translations` / `language.ini` 的 `[korean]` 段中文） | CC BY-NC-SA 4.0（署名-非商业-相同方式共享） | [LICENSE-TRANSLATION.txt](LICENSE-TRANSLATION.txt) |
+| ABI-DOS 游戏本体、英文原文、美术素材 | © **Fernando SM**，本仓库不主张任何权利 | — |
+
+简单说：**脚本随便用；译文要署名、非商业、同协议；字体跟 OFL 走；游戏的一切权利归作者。**
 
 > `language.ini` 是完整文件（含游戏原有的英/西/法语言段），仅为方便「拖进去覆盖」而提供。
-> **请勿将本仓库中的游戏文本用于任何商业用途。** 若你是游戏作者并希望移除本仓库，请联系我。
+> 那些段落的版权仍归游戏作者，**不得用于任何商业用途**。
+> 若你是游戏作者并希望移除本仓库，请提 Issue，我会立即处理。
 
 ## 致谢
 
